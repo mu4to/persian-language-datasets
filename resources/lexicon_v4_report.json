@@ -1,0 +1,74 @@
+{
+  "version": "4.0",
+  "dataset": "Persian Language Dataset Suite",
+  "resource_type": "lexicon",
+  "total_categories": 25,
+  "total_entries": 453,
+  "total_unique_words": 444,
+  "total_duplicate_words": 9,
+  "category_statistics": {
+    "1_personal_names": 16,
+    "2_family_and_relationships": 15,
+    "3_anatomy": 16,
+    "4_animals": 20,
+    "5_plants_and_agriculture": 16,
+    "6_food_and_drinks": 20,
+    "7_objects_and_household": 16,
+    "8_places_and_geography": 20,
+    "9_abstract_and_social_concepts": 20,
+    "10_professions": 24,
+    "11_adjectives": 24,
+    "12_verbs": 30,
+    "13_adverbs": 16,
+    "14_pronouns_and_demonstratives": 16,
+    "15_grammatical_particles": 18,
+    "16_numbers_and_units": 20,
+    "17_emotions_and_mental_states": 16,
+    "18_time_and_calendar": 16,
+    "19_digital_and_technology": 20,
+    "20_sciences": 20,
+    "21_art_culture_and_literature": 16,
+    "22_clothing_and_appearance": 14,
+    "23_transportation": 14,
+    "24_sports_and_physical_activities": 14,
+    "25_law_economics_and_administration": 16
+  },
+  "duplicate_words": {
+    "انار": [
+      "5_plants_and_agriculture",
+      "6_food_and_drinks"
+    ],
+    "زعفران": [
+      "5_plants_and_agriculture",
+      "6_food_and_drinks"
+    ],
+    "کتابخانه": [
+      "7_objects_and_household",
+      "8_places_and_geography"
+    ],
+    "امید": [
+      "9_abstract_and_social_concepts",
+      "17_emotions_and_mental_states"
+    ],
+    "شفاف": [
+      "11_adjectives",
+      "11_adjectives"
+    ],
+    "عمیق": [
+      "11_adjectives",
+      "11_adjectives"
+    ],
+    "دیروز": [
+      "13_adverbs",
+      "18_time_and_calendar"
+    ],
+    "فردا": [
+      "13_adverbs",
+      "18_time_and_calendar"
+    ],
+    "کشتی": [
+      "23_transportation",
+      "24_sports_and_physical_activities"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "family": "comprehension",
+  "target_per_level": 100000,
+  "total": 500000,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 100000,
+    "L4": 100000
+  },
+  "by_split": {
+    "L0/train": 79977,
+    "L0/validation": 10021,
+    "L0/test": 10002,
+    "L1/train": 80025,
+    "L1/validation": 9986,
+    "L1/test": 9989,
+    "L2/train": 80101,
+    "L2/validation": 9979,
+    "L2/test": 9920,
+    "L3/train": 80052,
+    "L3/validation": 9923,
+    "L3/test": 10025,
+    "L4/train": 79952,
+    "L4/validation": 10159,
+    "L4/test": 9889
+  },
+  "by_task": {
+    "reading_mcq": 309940,
+    "inference_mcq": 84907,
+    "true_false_notgiven": 84934,
+    "cause_effect_mcq": 20219
+  },
+  "by_subcategory": {
+    "factual": 175007,
+    "who_question": 109926,
+    "sequence": 25007,
+    "arithmetic": 33050,
+    "verification": 84934,
+    "comparison": 18523,
+    "cause_effect": 20219,
+    "multi_hop": 33334
+  },
+  "rejects": {
+    "duplicate": 7403
+  },
+  "seconds": 53.7,
+  "created_at": "2026-12-06T10:53:09Z"
+}

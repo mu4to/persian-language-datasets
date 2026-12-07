@@ -1,0 +1,49 @@
+{
+  "family": "vocabulary",
+  "target_per_level": 100000,
+  "total": 500000,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 100000,
+    "L4": 100000
+  },
+  "by_split": {
+    "L0/train": 79813,
+    "L0/test": 9561,
+    "L0/validation": 10626,
+    "L1/test": 9579,
+    "L1/validation": 9725,
+    "L1/train": 80696,
+    "L2/train": 80492,
+    "L2/test": 10099,
+    "L2/validation": 9409,
+    "L3/train": 80736,
+    "L3/validation": 9471,
+    "L3/test": 9793,
+    "L4/train": 78990,
+    "L4/test": 10972,
+    "L4/validation": 10038
+  },
+  "by_task": {
+    "odd_one_out": 76851,
+    "cloze": 51538,
+    "definition_matching": 25085,
+    "collocation_choice": 339290,
+    "word_formation": 7039,
+    "word_in_context": 197
+  },
+  "by_subcategory": {
+    "categories": 134770,
+    "definitions": 18704,
+    "collocations": 339290,
+    "word_formation": 7039,
+    "polysemy": 197
+  },
+  "rejects": {
+    "duplicate": 1327
+  },
+  "seconds": 37.8,
+  "created_at": "2026-12-06T11:01:03Z"
+}

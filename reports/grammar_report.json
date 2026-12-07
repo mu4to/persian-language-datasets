@@ -1,0 +1,58 @@
+{
+  "family": "grammar",
+  "target_per_level": 100000,
+  "total": 500000,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 100000,
+    "L4": 100000
+  },
+  "by_split": {
+    "L0/train": 80007,
+    "L0/validation": 10336,
+    "L0/test": 9657,
+    "L1/train": 78035,
+    "L1/test": 10836,
+    "L1/validation": 11129,
+    "L2/train": 81692,
+    "L2/test": 9474,
+    "L2/validation": 8834,
+    "L3/train": 79315,
+    "L3/test": 10835,
+    "L3/validation": 9850,
+    "L4/train": 80488,
+    "L4/test": 10276,
+    "L4/validation": 9236
+  },
+  "by_task": {
+    "multiple_choice": 229235,
+    "fill_in_blank": 90197,
+    "category_classification": 24588,
+    "transformation": 83782,
+    "guided_production": 4810,
+    "rule_identification": 1008,
+    "error_explanation": 20770,
+    "sentence_analysis": 45610
+  },
+  "by_subcategory": {
+    "sentence_structure": 76695,
+    "noun_phrase": 60110,
+    "subject_verb_agreement": 53431,
+    "verb_tense_aspect": 108167,
+    "prepositions": 7180,
+    "compound_sentence": 56094,
+    "passive_voice": 38257,
+    "information_structure": 28557,
+    "syntactic_ambiguity": 22367,
+    "ellipsis_movement": 20652,
+    "grammar_vs_style": 28490
+  },
+  "rejects": {
+    "duplicate": 53475,
+    "conflict": 511
+  },
+  "seconds": 102.2,
+  "created_at": "2026-12-06T10:58:43Z"
+}

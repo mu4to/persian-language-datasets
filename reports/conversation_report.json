@@ -1,0 +1,47 @@
+{
+  "family": "conversation",
+  "target_per_level": 100000,
+  "total": 500000,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 100000,
+    "L4": 100000
+  },
+  "by_split": {
+    "L0/train": 79854,
+    "L0/validation": 9999,
+    "L0/test": 10147,
+    "L1/train": 79956,
+    "L1/test": 9124,
+    "L1/validation": 10920,
+    "L2/train": 79763,
+    "L2/validation": 10689,
+    "L2/test": 9548,
+    "L3/train": 79928,
+    "L3/test": 10040,
+    "L3/validation": 10032,
+    "L4/train": 79825,
+    "L4/test": 10068,
+    "L4/validation": 10107
+  },
+  "by_task": {
+    "register_choice": 116229,
+    "next_turn_choice": 198346,
+    "intent_classification": 44190,
+    "dialogue_qa": 141235
+  },
+  "by_subcategory": {
+    "register": 116229,
+    "next_turn": 198346,
+    "intent": 44190,
+    "dialogue_qa": 122551,
+    "self_correction": 18684
+  },
+  "rejects": {
+    "duplicate": 84868
+  },
+  "seconds": 69.0,
+  "created_at": "2026-12-06T10:54:19Z"
+}

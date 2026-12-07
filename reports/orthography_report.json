@@ -1,0 +1,49 @@
+{
+  "family": "orthography",
+  "target_per_level": 100000,
+  "total": 500000,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 100000,
+    "L4": 100000
+  },
+  "by_split": {
+    "L0/train": 80203,
+    "L0/test": 9185,
+    "L0/validation": 10612,
+    "L1/train": 80688,
+    "L1/test": 9184,
+    "L1/validation": 10128,
+    "L2/train": 81428,
+    "L2/validation": 8853,
+    "L2/test": 9719,
+    "L3/validation": 9876,
+    "L3/train": 79923,
+    "L3/test": 10201,
+    "L4/validation": 10059,
+    "L4/train": 80024,
+    "L4/test": 9917
+  },
+  "by_task": {
+    "spelling_choice": 3496,
+    "script_normalization": 98332,
+    "punctuation_insertion": 210530,
+    "spelling_correction": 145216,
+    "zwnj_placement": 42426
+  },
+  "by_subcategory": {
+    "spelling": 29704,
+    "digits": 3000,
+    "punctuation": 210530,
+    "zwnj": 112767,
+    "script": 96332,
+    "mixed_errors": 47667
+  },
+  "rejects": {
+    "duplicate": 5435
+  },
+  "seconds": 36.6,
+  "created_at": "2026-12-06T10:59:20Z"
+}

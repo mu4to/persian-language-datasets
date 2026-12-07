@@ -1,0 +1,142 @@
+{
+  "dataset_id": "persian-language-datasets",
+  "version": "1.0.0",
+  "language": "fa",
+  "created_at": "2026-12-06T10:48:39Z",
+  "target_per_family": 500000,
+  "target_per_family_level": 100000,
+  "split_ratio": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "shard_size": 15000,
+  "levels": {
+    "L0": "مقدماتی مطلق: کلمات کلیدی پایه، ساختارهای اسمی و فعلی بسیار ساده و روزمره",
+    "L1": "مبتدی: جمله‌های ساده تک‌بندی با مطابقت‌های نهاد و فعل اولیه و افعال رایج",
+    "L2": "متوسط: جملات مرکب با حروف ربط همپایه و وابسته، توصیف‌های صفتی و وندهای پرکاربرد",
+    "L3": "پیشرفته: ساختارهای معلوم و مجهول، عبارات اسمی توسعه‌یافته، استدلال‌های منطقی و روابط معنایی عمیق",
+    "L4": "تخصصی: ساخت‌های نحوی ابهام‌آمیز، جابه‌جایی‌های نشان‌دار سازه‌ای، تحلیل‌های استعاری و متون ممیزی‌شده ادبی"
+  },
+  "families": {
+    "comprehension": {
+      "desc": "درک مطلب و پردازش اطلاعات متنی",
+      "task_types": [
+        "reading_mcq",
+        "true_false_notgiven",
+        "inference_mcq",
+        "cause_effect_mcq"
+      ]
+    },
+    "conversation": {
+      "desc": "گفت‌وگو، نقش‌آفرینی و تشخیص مقاصد گفتاری",
+      "task_types": [
+        "next_turn_choice",
+        "dialogue_qa",
+        "intent_classification",
+        "register_choice"
+      ]
+    },
+    "correction": {
+      "desc": "اصلاح و ممیزی خطاهای ساختاری، دستوری و نگارشی",
+      "task_types": [
+        "error_correction",
+        "error_detection",
+        "error_classification"
+      ]
+    },
+    "evaluation": {
+      "desc": "ارزیابی quality، انطباق منطقی و نمره‌دهی پاسخ‌ها",
+      "task_types": [
+        "answer_grading",
+        "response_comparison",
+        "rubric_scoring",
+        "consistency_check"
+      ]
+    },
+    "grammar": {
+      "desc": "دستور زبان ساختاریافته و منطق جمله‌سازی",
+      "task_types": [
+        "multiple_choice",
+        "fill_in_blank",
+        "transformation",
+        "sentence_analysis",
+        "error_explanation",
+        "category_classification",
+        "guided_production",
+        "rule_identification"
+      ]
+    },
+    "orthography": {
+      "desc": "املا، رسم‌الخط معیار و نشانه‌گذاری علمی",
+      "task_types": [
+        "spelling_choice",
+        "zwnj_placement",
+        "punctuation_insertion",
+        "script_normalization",
+        "spelling_correction"
+      ]
+    },
+    "semantics": {
+      "desc": "معناشناسی، روابط معنایی لغات و جملات",
+      "task_types": [
+        "synonym_choice",
+        "antonym_choice",
+        "analogy",
+        "entailment",
+        "sentence_relation",
+        "word_in_context",
+        "semantic_plausibility"
+      ]
+    },
+    "vocabulary": {
+      "desc": "واژگان، تعاریف لغات، هم‌نشینی‌ها و وندهای ساختاری",
+      "task_types": [
+        "definition_matching",
+        "word_in_context",
+        "word_formation",
+        "collocation_choice",
+        "odd_one_out",
+        "cloze"
+      ]
+    },
+    "writing": {
+      "desc": "نگارش خلاق، خلاصه‌سازی و بازنویسی‌های سبکی",
+      "task_types": [
+        "style_rewrite",
+        "sentence_ordering",
+        "connector_choice",
+        "convention_choice",
+        "sentence_restructuring",
+        "summary_selection"
+      ]
+    }
+  },
+  "schema_fields": [
+    "id",
+    "language",
+    "dataset",
+    "family",
+    "subcategory",
+    "level",
+    "task_type",
+    "instruction",
+    "input",
+    "output",
+    "options",
+    "answer_index",
+    "explanation",
+    "difficulty",
+    "tags",
+    "group_id",
+    "source",
+    "generation",
+    "validation",
+    "license"
+  ],
+  "defaults": {
+    "license": "CC0-1.0",
+    "human_review": "approved"
+  },
+  "root_path": "/content/drive/MyDrive/persian-language-datasets"
+}

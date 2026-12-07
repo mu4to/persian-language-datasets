@@ -1,0 +1,50 @@
+{
+  "family": "writing",
+  "target_per_level": 100000,
+  "total": 500000,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 100000,
+    "L4": 100000
+  },
+  "by_split": {
+    "L0/test": 10105,
+    "L0/train": 80008,
+    "L0/validation": 9887,
+    "L1/train": 80020,
+    "L1/validation": 9929,
+    "L1/test": 10051,
+    "L2/train": 80157,
+    "L2/validation": 9957,
+    "L2/test": 9886,
+    "L3/validation": 9879,
+    "L3/train": 80096,
+    "L3/test": 10025,
+    "L4/train": 80201,
+    "L4/test": 9855,
+    "L4/validation": 9944
+  },
+  "by_task": {
+    "style_rewrite": 154171,
+    "sentence_ordering": 197706,
+    "connector_choice": 29126,
+    "convention_choice": 20848,
+    "sentence_restructuring": 34625,
+    "summary_selection": 63524
+  },
+  "by_subcategory": {
+    "register_rewrite": 154171,
+    "ordering": 197706,
+    "cohesion": 29126,
+    "letter_conventions": 20848,
+    "restructuring": 34625,
+    "summary": 63524
+  },
+  "rejects": {
+    "duplicate": 137227
+  },
+  "seconds": 63.7,
+  "created_at": "2026-12-06T11:02:08Z"
+}

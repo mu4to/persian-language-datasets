@@ -1,0 +1,45 @@
+{
+  "family": "correction",
+  "target_per_level": 100000,
+  "total": 500000,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 100000,
+    "L4": 100000
+  },
+  "by_split": {
+    "L0/train": 80307,
+    "L0/test": 9901,
+    "L0/validation": 9792,
+    "L1/train": 79951,
+    "L1/test": 10017,
+    "L1/validation": 10032,
+    "L2/train": 79730,
+    "L2/validation": 10277,
+    "L2/test": 9993,
+    "L3/train": 79976,
+    "L3/test": 9945,
+    "L3/validation": 10079,
+    "L4/validation": 9873,
+    "L4/train": 80086,
+    "L4/test": 10041
+  },
+  "by_task": {
+    "error_correction": 236536,
+    "error_detection": 175634,
+    "error_classification": 87830
+  },
+  "by_subcategory": {
+    "sentence_errors": 225625,
+    "error_detection": 175634,
+    "error_type": 87830,
+    "preposition": 10911
+  },
+  "rejects": {
+    "duplicate": 2529
+  },
+  "seconds": 42.9,
+  "created_at": "2026-12-06T10:55:03Z"
+}

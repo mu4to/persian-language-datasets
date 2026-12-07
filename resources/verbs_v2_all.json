@@ -1,0 +1,602 @@
+[
+ {
+  "inf": "آباد کردن",
+  "kind": "compound",
+  "preverbal": "آباد",
+  "light": "کردن",
+  "past": "آباد کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آب دادن",
+  "kind": "compound",
+  "preverbal": "آب",
+  "light": "دادن",
+  "past": "آب داد",
+  "pres": "ده",
+  "subj": "بده",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آموختن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آموخت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آموزاندن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آموزاند",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آویختن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آویخت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آوردن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آورد",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آزردن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آزرد",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آزمودن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آزمود",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آسودن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آسود",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آشامیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آشامید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آشفتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آشفت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آشکار کردن",
+  "kind": "compound",
+  "preverbal": "آشکار",
+  "light": "کردن",
+  "past": "آشکار کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آفریدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آفرید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آکندن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آکند",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آگاه کردن",
+  "kind": "compound",
+  "preverbal": "آگاه",
+  "light": "کردن",
+  "past": "آگاه کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آگاه شدن",
+  "kind": "compound",
+  "preverbal": "آگاه",
+  "light": "شدن",
+  "past": "آگاه شد",
+  "pres": "شو",
+  "subj": "بشو",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آلودن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آلود",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آمیختن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "آمیخت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "آویزان کردن",
+  "kind": "compound",
+  "preverbal": "آویزان",
+  "light": "کردن",
+  "past": "آویزان کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بافتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بافت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "باختن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "باخت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "باریدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بارید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بازآمدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بازآمد",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بازبینی کردن",
+  "kind": "compound",
+  "preverbal": "بازبینی",
+  "light": "کردن",
+  "past": "بازبینی کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بازداشتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بازداشت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "باز کردن",
+  "kind": "compound",
+  "preverbal": "باز",
+  "light": "کردن",
+  "past": "باز کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بازگشتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بازگشت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بازماندن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بازماند",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بازنویسی کردن",
+  "kind": "compound",
+  "preverbal": "بازنویسی",
+  "light": "کردن",
+  "past": "بازنویسی کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بخشیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بخشید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بخشودن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بخشود",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "برداشتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "برداشت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بردن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "برد",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "برخاستن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "برخاست",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "برخورد کردن",
+  "kind": "compound",
+  "preverbal": "برخورد",
+  "light": "کردن",
+  "past": "برخورد کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "برگزیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "برگزید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "برگشتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "برگشت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "برگرفتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "برگرفت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بریدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "برید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بستن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بست",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بخش کردن",
+  "kind": "compound",
+  "preverbal": "بخش",
+  "light": "کردن",
+  "past": "بخش کرد",
+  "pres": "کن",
+  "subj": "بکن",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بلعیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بلعید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "بوییدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "بویید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پاشیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پاشید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پاییدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پایید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پذیرفتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پذیرفت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پرسیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پرسید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پرستیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پرستید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پروراندن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پروراند",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پروردن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پرورد",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پریدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پرید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پزیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پزید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پختن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پخت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پوشاندن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پوشاند",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پوشیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پوشید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پیمودن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پیمود",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "پیوستن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "پیوست",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "تابیدن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "تابید",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ },
+ {
+  "inf": "تاب آوردن",
+  "kind": "compound",
+  "preverbal": "تاب",
+  "light": "آوردن",
+  "past": "تاب آورد",
+  "pres": "آور",
+  "subj": "بیاور",
+  "status": "no_annotation"
+ },
+ {
+  "inf": "تافتن",
+  "kind": "simple",
+  "preverbal": "",
+  "light": "",
+  "past": "تافت",
+  "pres": null,
+  "subj": null,
+  "status": "no_annotation"
+ }
+]

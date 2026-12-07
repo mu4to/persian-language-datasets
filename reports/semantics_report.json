@@ -1,0 +1,52 @@
+{
+  "family": "semantics",
+  "target_per_level": 100000,
+  "total": 428463,
+  "by_level": {
+    "L0": 100000,
+    "L1": 100000,
+    "L2": 100000,
+    "L3": 85820,
+    "L4": 42643
+  },
+  "by_split": {
+    "L0/train": 80405,
+    "L0/test": 9546,
+    "L0/validation": 10049,
+    "L1/train": 79721,
+    "L1/validation": 11208,
+    "L1/test": 9071,
+    "L2/train": 80372,
+    "L2/validation": 11325,
+    "L2/test": 8303,
+    "L3/train": 68561,
+    "L3/validation": 8645,
+    "L3/test": 8614,
+    "L4/train": 34254,
+    "L4/test": 4187,
+    "L4/validation": 4202
+  },
+  "by_task": {
+    "antonym_choice": 20319,
+    "analogy": 220620,
+    "semantic_plausibility": 104923,
+    "synonym_choice": 24799,
+    "entailment": 51493,
+    "sentence_relation": 5631,
+    "word_in_context": 678
+  },
+  "by_subcategory": {
+    "antonyms": 20319,
+    "analogy": 220620,
+    "plausibility": 104923,
+    "synonyms": 24799,
+    "entailment": 51493,
+    "sentence_relation": 5631,
+    "polysemy": 678
+  },
+  "rejects": {
+    "duplicate": 4971
+  },
+  "seconds": 64.5,
+  "created_at": "2026-12-06T11:00:25Z"
+}
